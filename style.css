@@ -1,0 +1,89 @@
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+h1 {
+    
+
+
+}
+
+header {
+    background-color: crimson;
+    text-align: center;
+    align-items: end;
+    color: aliceblue;
+
+}
+.titulo{
+    padding-top: 10px;;
+}
+
+.welc {
+    text-align: center;
+    
+}
+
+.nave {
+    text-align: end  ;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+img{
+    height: 400px;
+    width: 100%;
+}
+
+
+form{
+    border-radius: 10px;
+    background-color: rgba(247, 60, 60, 0.806);
+    border-color: black;
+    border-radius: 1px;
+    border: 1px;
+    padding: 10px;
+    align-content: center;
+    width: 80%; 
+    
+    
+
+    
+}
+
+label {
+    display: block;
+    color: aliceblue;
+    
+}
+
+input{
+    width: 90%;
+    height: 20px;
+    border-radius: 5px;
+    padding-bottom: 10px;
+    align-items: center;
+    
+    
+}
+.formulario{
+    padding-left: 1300px;
+}
+
+button{
+
+    background-color: chocolate;
+    border-radius: 2px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-radius: 1px;
+    border-color: aliceblue;
+    padding: 5px;
+}
+footer {
+    background-color: darkcyan;
+    padding: 10px;
+    text-align: center;
+    
+}

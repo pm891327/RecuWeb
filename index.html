@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante La Buena Mesa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <section class="titulo">
+            <h1>Restaurante La Buena Mesa</h1>
+            <p>comida casera con sabor tradicional</p>
+        </section>
+        <section class="nave">
+        <nav>
+            <a href="inicio">Inicio</a>
+            <a href="inicio">Platos</a>
+            <a href="inicio">Reservas</a>
+        </nav>
+        </section>
+    </header>
+    <main>
+        <img src="imagen_main_page.jpg" alt="foto">
+        
+        <div class="welc">
+            <h2>Bienvenidos a La Buena Mesa</h2>
+            <p>En La Buena Mesa ofrecemos platos caseros elaborados con ingredientes frescos y recetas tradicionales.</p>
+        </div>
+        
+
+
+        <h2>Nuestra carta</h2>
+        <ul>
+            <li>Riahis fritos</li>
+            <li>pasta carbonara</li>
+            <li>chuchi</li>
+        </ul>
+        <section class="formulario">
+        <h2>Reserva tu mesa</h2>
+        <form action="reserva">
+            <div class="name">
+                <label for="name">Tu nombre</label>
+                <input type="text" name="name" id="name">
+            </div>
+            <div class="tel">
+                <label for="tel">Tu telefono</label>
+                <input type="text" name="tel" id="tel">
+            </div>
+            <div class="day">
+                <label for="day">Dia<label>
+                <input type="date" name="day" id="day">
+            </div> 
+            <div class="time">
+                <label for="time">Hora</label>
+                <input type="datetime" name="time" id="time">
+            </div>
+            <div class="submit">
+                <button>Enviar</button>
+            </div>                                   
+        </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Restaurante La Buena Mesa</p>
+    </footer>
+</body>
+</html>
